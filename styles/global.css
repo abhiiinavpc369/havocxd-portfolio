@@ -1,0 +1,51 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.marquee-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.marquee-track {
+  display: flex;
+  gap: 3rem;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.marquee-track>* {
+  flex-shrink: 0;
+}
+
+.fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5rem;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.fade-left {
+  left: 0;
+  background: linear-gradient(to right, #0f0f12, transparent);
+}
+
+.fade-right {
+  right: 0;
+  background: linear-gradient(to left, #0f0f12, transparent);
+}
+
+@keyframes badgePulse {
+  0% { box-shadow: 0 0 0 0 rgba(59,130,246,0.8); }
+  70% { box-shadow: 0 0 0 10px rgba(59,130,246,0); }
+  100% { box-shadow: 0 0 0 0 rgba(59,130,246,0); }
+}
+.badge-pulse {
+  animation: badgePulse 2s infinite;
+}

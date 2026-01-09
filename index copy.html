@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HavocXD — Thumbnail Artist</title>
+
+    <meta name="description" content="HavocXD is a high-end thumbnail artist trusted by 50+ creators." />
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bgDark: '#0f0f12',
+                        bgSoft: '#15151b',
+                        accentBlue: '#3b82f6',
+                        accentGreen: '#22c55e'
+                    },
+                    boxShadow: {
+                        cyanGlow: '0 0 35px rgba(34,211,238,0.9)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Fonts + Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Afacad+Black&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- Importing Styles -->
+    <link rel="stylesheet" href="styles/global.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-bgDark text-white overflow-x-hidden">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="fixed top-0 inset-x-0 z-50 px-4">
+        <nav class="mx-auto mt-4
+           max-w-fit sm:max-w-5xl
+           bg-bgSoft/80 backdrop-blur
+           border border-white/10
+           rounded-full
+           px-6 sm:px-10
+           h-14 sm:h-16
+           flex items-center justify-between
+           gap-6 sm:gap-10">
+
+            <!-- Logo -->
+            <div class="font-semibold text-lg sm:text-2xl tracking-wide whitespace-nowrap">
+                HavocXD
+            </div>
+
+            <!-- CTA Button -->
+            <a href="https://x.com/JayantVish1579" target="_blank" class="group relative inline-flex items-center gap-2
+             px-4 sm:px-6 py-2
+             rounded-full
+             bg-cyan-400 text-black font-semibold
+             shadow-cyanGlow
+             overflow-hidden
+             text-sm sm:text-base">
+
+                <span>Work With Me</span>
+
+                <span class="relative w-4 h-4">
+                    <i class="fa-solid fa-arrow-right absolute inset-0
+                 transition-all duration-300
+                 group-hover:translate-x-4 group-hover:opacity-0"></i>
+                    <i class="fa-solid fa-arrow-right absolute inset-0
+                 -translate-x-4 opacity-0
+                 transition-all duration-300
+                 group-hover:translate-x-0 group-hover:opacity-100"></i>
+                </span>
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="min-h-screen flex items-center justify-center pt-32 px-4 text-center relative">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.12),transparent_65%)]">
+        </div>
+
+        <div class="relative max-w-4xl mx-auto flex flex-col items-center gap-5">
+
+            <!-- Trust pill -->
+            <span class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full
+         bg-accentGreen/10 border border-accentGreen/20
+         text-accentGreen text-xs sm:text-sm">
+
+                <!-- Creator icons -->
+                <span class="flex -space-x-2">
+                    <img class="w-6 h-6 rounded-full border border-bgDark
+             transition-all duration-300
+             hover:-translate-y-1 hover:shadow-[0_0_12px_rgba(34,197,94,0.8)]"
+                        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iMTYiIGZpbGw9IiMyMmM1NWUiLz48L3N2Zz4="
+                        alt="Creator 1" />
+
+                    <img class="w-6 h-6 rounded-full border border-bgDark
+             transition-all duration-300
+             hover:-translate-y-1 hover:shadow-[0_0_12px_rgba(34,197,94,0.8)]"
+                        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iMTYiIGZpbGw9IiMzYjgyZjYiLz48L3N2Zz4="
+                        alt="Creator 2" />
+
+                    <img class="w-6 h-6 rounded-full border border-bgDark
+             transition-all duration-300
+             hover:-translate-y-1 hover:shadow-[0_0_12px_rgba(34,197,94,0.8)]"
+                        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iMTYiIGZpbGw9IiMwNmI2ZDQiLz48L3N2Zz4="
+                        alt="Creator 3" />
+                </span>
+
+                <!-- Text -->
+                <span>Trusted by 50+ creators</span>
+            </span>
+
+
+            <!-- Headings -->
+            <p class="font-['Montserrat'] font-extrabold text-accentBlue text-3xl sm:text-4xl">
+                Let’s Work Together
+            </p>
+
+            <h1 class="font-['Montserrat'] font-extrabold
+         text-4xl sm:text-5xl md:text-6xl xl:text-7xl
+         leading-tight sm:whitespace-nowrap">
+
+                Where Creativity Meets <br>
+                <span class="text-accentBlue"> Clean Cuts</span>
+            </h1>
+
+
+            <p class="max-w-xl text-gray-400 text-sm sm:text-base">
+                Professional video editing that converts views into virality.
+            </p>
+
+            <!-- Showcase -->
+            <div
+                class="w-full max-w-md sm:max-w-lg rounded-xl bg-bgSoft border border-white/5 aspect-video flex items-center justify-center text-gray-500 text-sm">
+                16:9 Showcase Reel Placeholder
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= DIVIDER ================= -->
+    <div
+        class="h-px w-full bg-gradient-to-r from-transparent via-accentBlue/60 to-transparent shadow-[0_0_25px_rgba(59,130,246,0.7)]">
+    </div>
+    <!-- WORKED WITH
+    <section class="py-24">
+        <h3 class="text-center text-xl font-semibold text-gray-300 mb-12">Worked With</h3>
+        <div class="marquee-wrapper">
+            <div class="fade fade-left"></div>
+            <div class="fade fade-right"></div>
+            <div class="marquee-track" id="marqueeTrack">
+                <div class="flex items-center gap-4"> <img class="w-12 h-12 rounded-full"
+                        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iODAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiByeD0iNDAiIGZpbGw9IiMzYjgyZjYiLz48L3N2Zz4=" />
+                    <div>
+                        <div class="font-semibold">Creator One</div>
+                        <div class="text-sm text-gray-400">1.2M Subs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script></script> -->
+
+    <section class="py-20 px-4">
+        <div class="max-w-5xl mx-auto bg-bgSoft border border-white/5 rounded-3xl
+              p-8 sm:p-12 text-center
+              shadow-[0_0_40px_rgba(59,130,246,0.15)]">
+
+            <h2 class="font-['Montserrat'] font-extrabold text-3xl sm:text-5xl text-white mb-10">
+                Creators I Worked With!
+            </h2>
+
+            <!-- GRID -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4
+                gap-x-4 gap-y-6 sm:gap-x-6 sm:gap-y-7
+                place-items-center mb-10">
+
+                <!-- CREATOR -->
+                <a href="https://youtube.com/@iamtokimii" target="_blank"
+                    class="group relative flex flex-col items-center text-center">
+
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10
+                      transition group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(59,130,246,0.7)]" src="assets/images/logo/tokimi.png" />
+
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+
+                    <div class="font-semibold text-sm leading-tight">@iamtokimii</div>
+                    <div class="text-xs text-gray-400 leading-tight">23.5k subscribers</div>
+                </a>
+
+                <!-- 2 -->
+                <a href="https://youtube.com/@ClouzzaMC" target="_blank"
+                    class="group relative flex flex-col items-center text-center">
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10 transition
+                      group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(34,197,94,0.7)]" src="assets/images/logo/ClouzzaMC.png" />
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+                    <div class="font-semibold text-sm leading-tight">@ClouzzaMC</div>
+                    <div class="text-xs text-gray-400 leading-tight">10.2k subscribers</div>
+                </a>
+
+                <!-- 3 -->
+                <a href="https://youtube.com/@dejojotheawsome" target="_blank"
+                    class="group relative flex flex-col items-center text-center">
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10 transition
+                      group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(6,182,212,0.7)]"
+                            src="assets/images/logo/Dejojotheawsome.png" />
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+                    <div class="font-semibold text-sm leading-tight">@dejojotheawsome</div>
+                    <div class="text-xs text-gray-400 leading-tight">242k subscribers</div>
+                </a>
+
+                <!-- 4 -->
+                <a href="https://youtube.com/@Maximus60_Blox" target="_blank"
+                    class="group relative flex flex-col items-center text-center">
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10 transition
+                      group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(168,85,247,0.7)]" src="assets/images/logo/MaximusBlox.png" />
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+                    <div class="font-semibold text-sm leading-tight">@Maximus60_Blox</div>
+                    <div class="text-xs text-gray-400 leading-tight">1k subscribers</div>
+                </a>
+
+                <!-- 5 -->
+                <a href="https://youtube.com/@Griffmassyt" target="_blank"
+                    class="group relative flex flex-col items-center text-center">
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10 transition
+                      group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(59,130,246,0.7)]" src="assets/images/logo/Griffmass.png" />
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+                    <div class="font-semibold text-sm leading-tight">@Griffmassyt</div>
+                    <div class="text-xs text-gray-400 leading-tight">1.9m subscribers</div>
+                </a>
+
+                <!-- 6 -->
+                <a href="https://youtube.com/@RealApplino" target="_blank"
+                    class="group relative flex flex-col items-center text-center">
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10 transition
+                      group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(34,197,94,0.7)]" src="assets/images/logo/RealApplino.png" />
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+                    <div class="font-semibold text-sm leading-tight">@RealApplino</div>
+                    <div class="text-xs text-gray-400 leading-tight">145k subscribers</div>
+                </a>
+
+                <!-- 7 -->
+                <a href="https://youtube.com/@robloxgamerz" target="_blank"
+                    class="group relative flex flex-col items-center text-center min-w-[120px]">
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10 transition
+                      group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(6,182,212,0.7)]" src="assets/images/logo/RobloxGamerz.png" />
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+                    <div class="font-semibold text-sm leading-tight">@robloxgamerz</div>
+                    <div class="text-xs text-gray-400 leading-tight">261k subscribers</div>
+                </a>
+                <!-- 8 -->
+                <a href="https://youtube.com/@BelkiMinecraft target=" _blank"
+                    class="group relative flex flex-col items-center text-center min-w-[120px]">
+                    <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition
+                     text-[11px] px-2.5 py-1 rounded-full bg-black/80 text-white">
+                        Click to view channel
+                    </span>
+                    <div class="relative mb-1">
+                        <img class="w-16 h-16 sm:w-18 sm:h-18 md:w-20 md:h-20
+                      object-cover rounded-xl border border-white/10 transition
+                      group-hover:scale-110
+                      group-hover:shadow-[0_0_18px_rgba(6,182,212,0.7)]" src="assets/images/logo/Belki.png" />
+                        <span class="badge-pulse absolute -bottom-2 -right-2 w-5 h-5 rounded-full
+                       bg-accentBlue text-black flex items-center justify-center text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+                    <div class="font-semibold text-sm leading-tight">@BelkiMinecraft</div>
+                    <div class="text-xs text-gray-400 leading-tight">9.84K subscribers</div>
+                </a>
+
+            </div>
+
+            <a href="https://x.com/JayantVish1579" target="_blank" class="inline-flex items-center gap-2 px-10 py-3.5 rounded-full
+          bg-cyan-400 text-black font-semibold
+          shadow-[0_4px_12px_rgba(34,211,238,0.35)]
+          hover:shadow-[0_6px_16px_rgba(34,211,238,0.45)]
+          hover:scale-105 transition-all duration-300">
+                Work with me <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+
+
+        </div>
+    </section>
+
+
+
+
+    <!-- ================= ABOUT ================= -->
+    <section class="py-20 px-4 text-center max-w-3xl mx-auto">
+        <h3 class="font-['Montserrat'] font-extrabold  text-3xl sm:text-4xl mb-4">
+            About HavocXD
+        </h3>
+        <p class="text-gray-400">
+            HavocXD is a creator-focused editor specializing in high-retention thumbnails and visuals
+            that help content stand out and convert attention into growth.
+        </p>
+    </section>
+
+</body>
+<script src="js/script.js"></script>
+
+</html>
