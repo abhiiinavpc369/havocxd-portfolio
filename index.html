@@ -548,24 +548,26 @@ console.log("Contact me on discord for any website related work! - Aryavrat Stud
         </div>
     </section>
     <script>
-        document.querySelectorAll('.video-container').forEach(container => {
-            container.addEventListener('click', function () {
-                const videoId = this.getAttribute('data-id');
-                const iframe = this.querySelector('iframe');
-                const overlay = this.querySelector('.overlay');
+    document.querySelectorAll('.video-container').forEach(container => {
+        container.addEventListener('click', function () {
+            const videoId = this.getAttribute('data-id');
+            const iframe = this.querySelector('iframe');
+            const overlay = this.querySelector('.overlay');
 
-                // Set the source to autoplay and mute
-                iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&loop=1&playlist=${videoId}&controls=0&modestbranding=1&rel=0`;
+            // 1. Updated URL: No 'mute' parameter means sound will play.
+            // Note: autoplay with sound ONLY works because this is triggered by a click.
+            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&loop=1&playlist=${videoId}&controls=1&modestbranding=1&rel=0`;
 
-                // Hide the overlay completely so the video is visible
-                overlay.style.opacity = '0';
-                overlay.style.pointerEvents = 'none';
+            // 2. Hide the overlay
+            overlay.style.opacity = '0';
+            overlay.style.pointerEvents = 'none';
 
-                // Allow pointer events on the iframe if you want users to be able to pause it later
-                // iframe.classList.remove('pointer-events-none'); 
-            });
+            // 3. IMPORTANT: Remove pointer-events-none so the user can interact 
+            // with the YouTube player (unmute, pause, etc.) after it starts.
+            iframe.classList.remove('pointer-events-none'); 
         });
-    </script>
+    });
+</script>
 
     </div>
     </section>
@@ -590,5 +592,6 @@ console.log("Contact me on discord for any website related work! - Aryavrat Stud
 <script src="js/script.js"></script>
 
 </html>
+
 
 
